@@ -1,0 +1,21 @@
+{
+  "name": "RisingPak Spotlight",
+  "short_name": "RisingPak",
+  "description": "A vibrant platform for emerging Pakistani and South Asian artists.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B1120",
+  "theme_color": "#E91E63",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='128' fill='%23006D77'/%3E%3Cpath d='M256 128l80 160h-160z' fill='%23FF6B00'/%3E%3Ccircle cx='256' cy='350' r='60' fill='%23E91E63'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='128' fill='%23006D77'/%3E%3Cpath d='M256 128l80 160h-160z' fill='%23FF6B00'/%3E%3Ccircle cx='256' cy='350' r='60' fill='%23E91E63'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
